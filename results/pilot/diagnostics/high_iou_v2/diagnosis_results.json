@@ -1,0 +1,300 @@
+[
+  {
+    "model": "baseline",
+    "frames": 10,
+    "total_gt": 15,
+    "total_detections": 10,
+    "total_tp": 10,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "tp_by_class": {
+      "prohibitory": 6,
+      "danger": 1,
+      "mandatory": 1,
+      "other": 2
+    },
+    "fp_by_class": {
+      "prohibitory": 0,
+      "danger": 0,
+      "mandatory": 0,
+      "other": 0
+    },
+    "fn_by_class": {
+      "prohibitory": 1,
+      "danger": 0,
+      "mandatory": 2,
+      "other": 2
+    },
+    "frame_stats": [
+      {
+        "frame": "00006.jpg",
+        "gt": 1,
+        "detections": 1,
+        "tp": 1,
+        "tp_by_class": {
+          "prohibitory": 1,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00025.jpg",
+        "gt": 2,
+        "detections": 0,
+        "tp": 0,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00027.jpg",
+        "gt": 2,
+        "detections": 2,
+        "tp": 2,
+        "tp_by_class": {
+          "prohibitory": 2,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00030.jpg",
+        "gt": 1,
+        "detections": 0,
+        "tp": 0,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00032.jpg",
+        "gt": 2,
+        "detections": 2,
+        "tp": 2,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 1,
+          "other": 1
+        }
+      },
+      {
+        "frame": "00044.jpg",
+        "gt": 1,
+        "detections": 0,
+        "tp": 0,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00046.jpg",
+        "gt": 1,
+        "detections": 1,
+        "tp": 1,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 1
+        }
+      },
+      {
+        "frame": "00057.jpg",
+        "gt": 1,
+        "detections": 1,
+        "tp": 1,
+        "tp_by_class": {
+          "prohibitory": 1,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00067.jpg",
+        "gt": 1,
+        "detections": 1,
+        "tp": 1,
+        "tp_by_class": {
+          "prohibitory": 1,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00071.jpg",
+        "gt": 3,
+        "detections": 2,
+        "tp": 2,
+        "tp_by_class": {
+          "prohibitory": 1,
+          "danger": 1,
+          "mandatory": 0,
+          "other": 0
+        }
+      }
+    ]
+  },
+  {
+    "model": "proposed",
+    "frames": 10,
+    "total_gt": 15,
+    "total_detections": 10,
+    "total_tp": 10,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "tp_by_class": {
+      "prohibitory": 6,
+      "danger": 1,
+      "mandatory": 1,
+      "other": 2
+    },
+    "fp_by_class": {
+      "prohibitory": 0,
+      "danger": 0,
+      "mandatory": 0,
+      "other": 0
+    },
+    "fn_by_class": {
+      "prohibitory": 1,
+      "danger": 0,
+      "mandatory": 2,
+      "other": 2
+    },
+    "frame_stats": [
+      {
+        "frame": "00006.jpg",
+        "gt": 1,
+        "detections": 1,
+        "tp": 1,
+        "tp_by_class": {
+          "prohibitory": 1,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00025.jpg",
+        "gt": 2,
+        "detections": 0,
+        "tp": 0,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00027.jpg",
+        "gt": 2,
+        "detections": 2,
+        "tp": 2,
+        "tp_by_class": {
+          "prohibitory": 2,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00030.jpg",
+        "gt": 1,
+        "detections": 0,
+        "tp": 0,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00032.jpg",
+        "gt": 2,
+        "detections": 2,
+        "tp": 2,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 1,
+          "other": 1
+        }
+      },
+      {
+        "frame": "00044.jpg",
+        "gt": 1,
+        "detections": 0,
+        "tp": 0,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00046.jpg",
+        "gt": 1,
+        "detections": 1,
+        "tp": 1,
+        "tp_by_class": {
+          "prohibitory": 0,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 1
+        }
+      },
+      {
+        "frame": "00057.jpg",
+        "gt": 1,
+        "detections": 1,
+        "tp": 1,
+        "tp_by_class": {
+          "prohibitory": 1,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00067.jpg",
+        "gt": 1,
+        "detections": 1,
+        "tp": 1,
+        "tp_by_class": {
+          "prohibitory": 1,
+          "danger": 0,
+          "mandatory": 0,
+          "other": 0
+        }
+      },
+      {
+        "frame": "00071.jpg",
+        "gt": 3,
+        "detections": 2,
+        "tp": 2,
+        "tp_by_class": {
+          "prohibitory": 1,
+          "danger": 1,
+          "mandatory": 0,
+          "other": 0
+        }
+      }
+    ]
+  }
+]
