@@ -107,18 +107,24 @@ python scripts/diagnose_high_iou_v2.py
 | Batch size | 8 |
 | Эпохи | 30 (early stopping patience=10) |
 | Optimizer | AdamW (auto-selected, lr=0.00125) |
-| Выбор checkpoint | `best.pt` по максимуму `mAP50-95` на validation |
+| Выбор checkpoint | `best.pt` по максимуму fitness = 0.1·mAP50 + 0.9·mAP50-95 |
 | Ultralytics | 8.3.40 |
 | PyTorch | 2.5.1+cu124 |
 | OpenCV | 4.10.0 |
 | GPU | NVIDIA GeForce RTX 3060 Laptop (6 GB VRAM) |
 | Random seed | 42 |
-| Порог уверенности при инференсе | 0.5 |
-| Порог IoU при оценке | 0.7 |
+| Порог отсечения предсказаний (conf) | по умолчанию Ultralytics (0.001) |
+| IoU для NMS | по умолчанию Ultralytics (0.7) |
+| IoU для сопоставления при оценке AP | по умолчанию Ultralytics (0.5 для mAP50, 0.5:0.95 для mAP50-95) |
+| Порог уверенности в диагностике (10 кадров) | 0.5 |
+
+*Примечание: скрипт `evaluate_stratified_v2.py` использует параметры `model.val()` по умолчанию Ultralytics 8.3.40. Явные значения `conf` и `iou` не передаются. Диагностический скрипт `diagnose_high_iou_v2.py` использует `conf=0.5` для фильтрации детекций.*
 
 ## Таблица эпох best.pt
 
 | Модель | Эпоша best.pt | mAP50 | mAP50-95 | fitness |
 |-------------------|------------------|------------------|------------------|------------------|
 | Baseline            | 30           | 	0.9792          | 0.8297 | 0.8447 |
-| Proposed          | 28           | 0.9664           | 0.7477 | 0.7477 |
+| Proposed          | 28           | 0.9664           | 0.7434 | 0.7477 |
+
+*Примечание: best.pt выбирается по максимуму fitness = 0.1·mAP50 + 0.9·mAP50-95. Для Proposed взят второй блок эпох (первый — старый запуск со стандартными аугментациями). Значение 0.7234 для Proposed — это mAP50-95 на эпохе 28, а 0.7477 — fitness на той же эпохе.*
